@@ -1,0 +1,29 @@
+→ Navegando a Meltwater...
+  page.title = Generating
+→ Password gate detectado, enviando passcode...
+→ Esperando .gz (hasta 300s)...
+→ Stall > 120s. Reload suave.
+→ Stall > 120s. Reload suave.
+
+✗ ERROR: No se obtuvo un .gz con datos en 300s.
+Últimos estados del endpoint snapshot:
+403 https://app.meltwater.com/report/public/***/snapshot
+403 https://app.meltwater.com/report/public/***/snapshot
+403 https://app.meltwater.com/report/public/***/snapshot
+403 https://app.meltwater.com/report/public/***/snapshot
+502 persistente = Meltwater bloquea la IP de salida.
+
+Traceback (most recent call last):
+  File "/home/runner/work/Demo_Arg/Demo_Arg/capture_meltwater.py", line 346, in main
+    payload = await capture_snapshot()
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Demo_Arg/Demo_Arg/capture_meltwater.py", line 295, in capture_snapshot
+    raise RuntimeError(
+RuntimeError: No se obtuvo un .gz con datos en 300s.
+Últimos estados del endpoint snapshot:
+403 https://app.meltwater.com/report/public/***/snapshot
+403 https://app.meltwater.com/report/public/***/snapshot
+403 https://app.meltwater.com/report/public/***/snapshot
+403 https://app.meltwater.com/report/public/***/snapshot
+502 persistente = Meltwater bloquea la IP de salida.
+

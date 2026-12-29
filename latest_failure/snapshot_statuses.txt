@@ -1,0 +1,4 @@
+403 https://app.meltwater.com/report/public/***/snapshot
+403 https://app.meltwater.com/report/public/***/snapshot
+403 https://app.meltwater.com/report/public/***/snapshot
+403 https://app.meltwater.com/report/public/***/snapshot
